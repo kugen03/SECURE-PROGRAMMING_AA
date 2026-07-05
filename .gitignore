@@ -1,0 +1,13 @@
+# Secrets — never commit
+.env
+
+# Composer dependencies
+/vendor/
+composer.lock
+
+# PHP cache
+*.cache
+
+# OS noise
+.DS_Store
+Thumbs.db
